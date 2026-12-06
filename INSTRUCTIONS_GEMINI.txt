@@ -1,6 +1,6 @@
-QuizFlash — 151 027 QCM
+QuizFlash — 200 000 QCM
 Dépôt public : https://github.com/paulinbrunnengreber-prog/quizflash-questions
 
-Télécharger QuizFlash-78800-QCM.zip et les 19 archives QuizFlash-supplement-*.zip à la racine du dépôt. Les archives contiennent 151 027 enregistrements au total.
+Télécharger QuizFlash-78800-QCM.zip et les 20 archives QuizFlash-supplement-*.zip à la racine du dépôt. Les archives contiennent 200 000 enregistrements au total.
 Lire les fichiers JSON de questions dans chaque archive. Les fichiers manifest*.json servent d’index et ne contiennent pas de questions. Conserver les identifiants et les champs de niveau, matière, chapitre et difficulté. Le champ answer donne l’indice de la bonne réponse, de 0 à 3, dans choices. Afficher explanation après la réponse.
 Compter les enregistrements lus puis les identifiants distincts avant l’import. Signaler les collisions et les données invalides. Certains lots contiennent des variantes d’un même type d’exercice. Importer les données sans remplacer le reste du site.
